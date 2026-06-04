@@ -6430,6 +6430,12 @@ int platform_get_ext_disp_type_v2(void *platform, int controller, int stream)
              ALOGE("%s: Invalid external display type: %d", __func__, disp_type);
              return -EINVAL;
         }
+        
+        if(disp_type == -1) {
+            disp_type = EXT_DISPLAY_TYPE_HDMI;
+            ALOGD("quectel, %s: force set hdmi", __func__);
+        }
+
     } else {
         disp_type = EXT_DISPLAY_TYPE_HDMI;
     }

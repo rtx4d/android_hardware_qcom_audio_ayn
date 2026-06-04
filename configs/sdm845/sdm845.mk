@@ -167,6 +167,10 @@ persist.vendor.audio.fluence.voicecall=true\
 persist.vendor.audio.fluence.voicerec=false\
 persist.vendor.audio.fluence.speaker=true
 
+#zhb add
+PRODUCT_PROPERTY_OVERRIDES += \
+persist.vendor.audio.speaker.prot.enable=true
+
 #
 #snapdragon value add features
 #
